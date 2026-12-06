@@ -35,6 +35,5 @@ pi-ai + 本机 HTTP，但模型响应仍是脚本化替身，不是三个真实�
 使用 DSH 宿主不等于调用 DeepSeek 模型；本轮真实模型新增调用 0。
 
 若以后分发包含第三方包的成品，应保留相应包原始 LICENSE/NOTICE，并按实际分发内容重新
-核对完整依赖许可。当前仓库未提供项目自身 LICENSE，本轮不擅自替作者选择开源许可证，
-也不将可展示等同于已许可他人再分发。独立归档的 Python 缓存实验使用 `legacy/python-cache-experiment/pyproject.toml`
+核对完整依赖许可。本项目自身新增代码采用根目录 `LICENSE`（MIT License）发布，第三方依赖仍受各自原始 LICENSE/NOTICE 条款约束。独立归档的 Python 缓存实验使用 `legacy/python-cache-experiment/pyproject.toml`
 及 `uv.lock` 中的依赖，未随本轮重新打包或完成许可证清查。

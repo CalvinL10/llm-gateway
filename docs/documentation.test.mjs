@@ -6,7 +6,7 @@ import test from 'node:test';
 
 const documents = [
   'README.md',
-  'README.en.md',
+  'README.zh-CN.md',
   'AGENTS.md',
   'PLAN.md',
   'docs/architecture.md',
@@ -54,9 +54,9 @@ test('shipped @llm-gateway/dsh-agent-gateway package contract targets exist on d
 });
 
 test('documentation preserves core safety boundaries and archive traceability', async () => {
-  const [readme, readmeEn, agents, snapshot, runbook] = await Promise.all([
+  const [readme, readmeZh, agents, snapshot, runbook] = await Promise.all([
     readFile('README.md', 'utf8'),
-    readFile('README.en.md', 'utf8'),
+    readFile('README.zh-CN.md', 'utf8'),
     readFile('AGENTS.md', 'utf8'),
     readFile('docs/history-snapshot.md', 'utf8'),
     readFile('docs/runbook.md', 'utf8'),
@@ -64,8 +64,8 @@ test('documentation preserves core safety boundaries and archive traceability', 
   assert.ok(agents.split(/\r?\n/).length <= 80, 'AGENTS.md must stay <= 80 lines');
   assert.match(readme, /127\.0\.0\.1/);
   assert.match(readme, /unknown/);
-  assert.match(readmeEn, /127\.0\.0\.1/);
-  assert.match(readmeEn, /unknown/);
+  assert.match(readmeZh, /127\.0\.0\.1/);
+  assert.match(readmeZh, /unknown/);
   assert.match(snapshot, /archive\/p01-p12-history/);
   assert.match(runbook, /ops\/lifecycle\.mjs/);
   assert.match(runbook, /ops\/maintenance\.mjs/);
